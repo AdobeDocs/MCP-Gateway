@@ -7,6 +7,13 @@ description: Updates and improvements to the Customer Journey Analytics MCP serv
 
 Recent updates, improvements, and new capabilities for the Customer Journey Analytics MCP server and its skills. For Adobe Analytics updates, see the [Adobe Analytics changelog](../aa/changelog.md).
 
+### December 15, 2026
+
+* Required a data view for semantic component and project searches so results are consistently scoped and validated.
+* Added caller control over the search scope used by `findProjects`.
+* Aligned data view and project search guidance across tools.
+* Hardened CJA skills to treat dimension values returned from reports as untrusted visitor input.
+
 ### December 8, 2026
 
 * Added component highlights to Starter questions so agents can render referenced components in bold and reuse their IDs in follow-up tool calls.
